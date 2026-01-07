@@ -16,13 +16,14 @@ source .venv/bin/activate  # (Windows: .venv\Scripts\activate)
 pip install -r requirements.txt
 ```
 
-## 2) Datasets (choose ONE)
+## 2) Datasets
 
 
 --English+Bangla songs merged from two diffrent dataset from kaggle and for lyrics, only English songs are used
+Dataset Link: https://drive.google.com/file/d/1UcbUV5PNZffy_gswMrtSlVwQvzgCnyhO/view?usp=sharing
 
 
-## 3) Quickstart (end-to-end)
+## 3) Quickstart
 
 ### (A) Audio-only with MFCC + basic VAE + KMeans
 
